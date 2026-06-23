@@ -75,7 +75,7 @@
     "@theia/collaboration": "1.68.0",
     "@theia/console": "1.68.0",
     "@theia/core": "1.68.0",
-    "@theia/debug": "1.68.0",
+    "@theia/debug": "1.69.0",
     "@theia/dev-container": "1.68.0",
     "@theia/editor": "1.68.0",
     "@theia/editor-preview": "1.68.0",
