@@ -106,7 +106,7 @@
     "@theia/scm": "1.68.0",
     "@theia/search-in-workspace": "1.68.0",
     "@theia/secondary-window": "1.68.0",
-    "@theia/task": "1.68.0",
+    "@theia/task": "1.69.0",
     "@theia/terminal": "1.68.0",
     "@theia/terminal-manager": "1.68.0",
     "@theia/test": "1.68.0",
