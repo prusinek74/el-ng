@@ -56,7 +56,7 @@
     "@theia/ai-copilot": "1.68.0",
     "@theia/ai-core": "1.68.0",
     "@theia/ai-core-ui": "1.68.0",
-    "@theia/ai-editor": "1.68.0",
+    "@theia/ai-editor": "1.71.0",
     "@theia/ai-google": "1.68.0",
     "@theia/ai-history": "1.68.0",
     "@theia/ai-huggingface": "1.68.0",
